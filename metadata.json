@@ -1,0 +1,8 @@
+{
+  "name": "Petualangan Menyelamatkan Masa Depan Indonesia",
+  "description": "Media Pembelajaran Interaktif (MPI) 3D berbasis web untuk IPA Kelas IX Bab 6 Isu-Isu Lingkungan Kurikulum Merdeka.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
